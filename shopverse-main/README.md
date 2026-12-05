@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ShopVerse - Full-Stack E-Commerce Application
 
 A production-ready 3-tier e-commerce web application built with React, Go (Fiber), and MySQL, deployed on AWS EKS using Helm charts.
@@ -1119,3 +1120,6 @@ jobs:
 ## License
 
 MIT
+=======
+# ShopVerse
+>>>>>>> 4b0cc8a40e2c8779fa19a63094c3d681399ea142
